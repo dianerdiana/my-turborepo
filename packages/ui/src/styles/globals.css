@@ -1,9 +1,10 @@
 @import "tailwindcss";
-@source "../../../apps/**/*.{ts,tsx}";
-@source "../../../components/**/*.{ts,tsx}";
-@source "../**/*.{ts,tsx}";
 
 @import "tw-animate-css";
+
+@source "../../../apps/**/*.{ts,tsx,astro}";
+@source "../../../components/**/*.{ts,tsx,astro}";
+@source "../**/*.{ts,tsx,astro}";
 
 @custom-variant dark (&:is(.dark *));
 
